@@ -1,0 +1,63 @@
+main { width: min(700px,94%); margin: clamp(20px,5vh,110px) auto; background: white; padding: clamp(16px,5vw,44px); border-radius: 24px; box-shadow: 0 16px 55px #18483912 }
+header, .row, nav, li, footer { display: flex; align-items: center; gap: 10px }
+header, footer { justify-content: space-between; flex-wrap: wrap }
+small { color: #127255; font-weight: 700; letter-spacing: .16em; font-size: 11px }
+h1 { margin: 2px 0 0; font-size: clamp(26px,5vw,38px); line-height: 1.2; letter-spacing: -.04em }
+strong { background: #e1f4eb; color: #116748; padding: 6px 12px; border-radius: 22px; font-size: 14px }
+form { margin: 28px 0 20px }
+button, input { font: inherit; color: inherit; border-radius: 10px }
+input:not([type=checkbox]) { min-width: 0; flex: 1; padding: 12px; border: 1px solid #c7d7d1 }
+button { cursor: pointer; border: none; background: transparent; padding: 8px 12px; font-size: 14px; font-weight: 600 }
+button:hover { background: #edf5f2 }
+:focus-visible { outline: 3px solid #64b99d; outline-offset: 2px }
+form button { background: #12694f; color: white; padding: 14px 18px }
+form button:hover { background: #084c37 }
+nav { gap: 3px; border-bottom: 1px solid #dee8e3; padding-bottom: 14px }
+nav button, footer, section, li button { color: #596e67 }
+[aria-pressed=true] { color: #0c6147; background: #def2e9 }
+section { text-align: center; padding: 44px 0; font-size: 14px }
+h2 { color: #18362e; font-size: 19px; margin: 8px 0 3px }
+ul { padding: 0; margin: 0 }
+li { padding: 13px 0 }
+li + li, footer { border-top: 1px solid #dee8e3 }
+li span { flex: 1; overflow-wrap: anywhere }
+li button { padding: 6px; display: flex }
+input[type=checkbox] { margin: 0; width: 20px; height: 20px; accent-color: #12694f; cursor: pointer }
+:checked + span { text-decoration: line-through; color: #697b75 }
+.delete:hover, [role=alert] { color: #a22d36; background: #fff1ef }
+footer { padding-top: 16px; font-size: 14px }
+footer button { color: #12694f; padding: 6px 0 }
+button:disabled { color: #899a93; cursor: default; background: transparent }
+@media(max-width: 500px) {
+  button, footer { font-size: 12px }
+  nav button { padding: 8px 6px }
+  form button { padding: 15px 9px }
+  li, .row { gap: 6px }
+  input:not([type=checkbox]) { padding: 10px 6px; font-size: 15px }
+}
+
+form { margin-bottom: 14px }
+.todo-form-meta, .history { display:flex; gap:8px; margin-top:6px; font-size:13px; color:var(--text-muted); min-height:22px }
+.todo-form-meta span { margin-left:auto; white-space:nowrap }
+.is-near { color:#a54c07; font-weight:600 }
+.is-over, p[role=alert] { color:var(--danger); margin:0; font-weight:600; background:none }
+input[aria-invalid=true]:not([type=checkbox]) { border-color:var(--danger); background:var(--danger-soft) }
+form button:disabled { background:#e2ebe6; color:#52695f }
+.search-field, .editor { position:relative; flex:1; min-width:0 }
+.editor input, .search-field input { width:100% }
+.editor p { font-size:13px }
+.search-field input[type=search] { padding-right:75px; background:#f6f9f8; border-color:var(--border) }
+.search-field span { position:absolute; right:12px; top:50%; transform:translateY(-50%); color:var(--accent); font-size:13px }
+.history { flex-wrap:wrap }
+.history button { background:#edf4f0; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; padding:4px 9px; font-size:12px }
+.history button:last-child { background:none; color:var(--text-muted) }
+[role=status] { font-size:14px; color:var(--accent); margin:10px 0 }
+mark { background:var(--accent-soft); color:inherit }
+.pending { min-height:100px }
+@media(max-width:560px) {
+  .todo-form-meta { font-size:12px; gap:5px }
+  [role=search] .row { gap:3px }
+  [role=search] button { padding:7px }
+  .search-field input[type=search] { padding-right:56px; font-size:13px }
+  .search-field span { right:5px; font-size:11px }
+}
